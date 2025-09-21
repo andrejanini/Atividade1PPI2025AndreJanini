@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">    
+    <title>Big Data Science</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand">Carreiras em Tecnologia</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Página inicial</a>
+                    </li>                
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Cursos
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="java-deep-dive.html">Java Deep Dive</a></li>
+                        <li><a class="dropdown-item" href="mastering-ia.html">Mastering IA</a></li>                        
+                        <li><a class="dropdown-item" href="microservices.html">Microservices</a></li>
+                        <li><a class="dropdown-item" href="data-lab.html">Data Lab</a></li>
+                        <li><a class="dropdown-item" href="big-data-ecosystem.html">Big Data Ecosystem</a></li>
+                        <li><a class="dropdown-item" href="big-data-science.html">Big Data Science</a></li>
+                        <li><a class="dropdown-item" href="ai-no-code.html">AI & No Code</a></li>
+                        <li><a class="dropdown-item" href="chatbots.html">Chatbots</a></li>
+                        <li><a class="dropdown-item" href="cyber-security.html">Cyber Security</a></li>
+                        <li><a class="dropdown-item" href="docker-kubernetes.html">Docker & Kubernetes</a></li>
+                    </ul>
+                    </li>
+                    <div class="d-flex">
+                        <a class="btn btn-outline-success" href="login.html">Login</a>
+                    </div>          
+                </ul>            
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-2 mb-2">
+        <div class="card p-5" style="background-color: #03315E;">
+            <div style="color: #2DE2B9">
+                <h1 class="text-center">Big Data Science</h1>
+            </div>
+            <div style="color: white">
+                <h4 class="text-center">Domine os fundamentos de Data Science e Big Data com estatística aplicada, Python, R e modelos de regressão.</h4>
+            </div>
+        </div>
+        <div class="mt-1 mb-1 p-4" style="align-items: center;">
+            <div style="max-width: fit-content; color:#03315E; text-align: center;">
+                <h2 class="card p-4" style="background-color: #08CD9E; color:#245E86">
+                    O que você vai aprender?
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        Você vai aprender a combinar conhecimento técnico, pensamento analítico e domínio de ferramentas computacionais para extrair valor de grandes volumes de dados, transformando informação em inteligência para a tomada de decisões. <br><br>
+
+                        Neste curso, você vai dominar conceitos fundamentais de Data Science, estatística aplicada e uso prático das ferramentas mais relevantes do mercado, como Excel, Python e R. A formação oferece uma base sólida para quem deseja dar os primeiros passos na área, com aplicação direta em problemas reais de negócio. <br>
+                        </h5>
+                    </div>
+                </h2>
+                <h2 class="card p-4" style="background-color: #245E86; color: #2DE2B9;">
+                    Carga horária
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        15 horas - Período: 11/09 a 25/09/2025 <br>
+                        </h5>
+                    </div>
+                </h2>
+                <h2 class="card p-4" style="background-color: #08CD9E; color:#245E86">                    
+                    Instrutor
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        Manoel Ferreira <br>
+                        </h5>
+                    </div>
+                </h2>                
+                <h2 class="card p-4" style="background-color: #245E86; color: #2DE2B9;">
+                    Nível
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        Intermediário <br>
+                        </h5>
+                    </div>
+                </h2>                
+                <h2 class="card p-4" style="background-color: #08CD9E; color:#245E86">
+                    Preço por vaga
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        R$ 700,00 <br>
+                        </h5>
+                    </div>
+                </h2>                
+                <h2 class="card p-4" style="background-color: #245E86; color: #2DE2B9;">
+                    Selecione a quantidade de vagas
+                    <div class="card p-4 mt-3">
+                        <div class="my-3">
+                        <input type="number" id="quantidade-vagas" class="form-control" min="0" max="40" value="0" 
+                            style="max-width: 200px; margin: 0 auto;">
+                        <div id="mensagem-vagas" class="mt-2 small text-danger"></div>
+                    </div>
+                </div>
+                </h2>                
+                <h2 class="card p-4" style="background-color: #08CD9E; color:#245E86">
+                    Valor total
+                    <div class="card p-4 mt-3">
+                        <h5 id="valor-total">
+                        R$ 0,00 <br><br>
+                        </h5>
+                    </div>
+                </h2>                
+                <h2 class="card p-4" style="background-color: #245E86; color: #2DE2B9;">
+                    Vagas disponíveis
+                    <div class="card p-4 mt-3">
+                        <h5 style="color: #03315E;">
+                        40 vagas <br>
+                        </h5>
+                    </div>
+                </h2>                
+            </div>
+        </div>
+    </div> 
+<script src="/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

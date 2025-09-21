@@ -1,0 +1,25 @@
+{
+  "name": "atividade1ppi2025andrejanini",
+  "version": "1.0.0",
+  "description": "Atividade 1 da disciplina de Programação para a Internet",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrejanini/Atividade1PPI2025AndreJanini.git"
+  },
+  "author": "André Janini",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/andrejanini/Atividade1PPI2025AndreJanini/issues"
+  },
+  "homepage": "https://github.com/andrejanini/Atividade1PPI2025AndreJanini#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}
